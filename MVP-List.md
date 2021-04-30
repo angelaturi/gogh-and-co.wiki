@@ -32,7 +32,6 @@ Masterpiece is a clone of Google Arts & Culture, an online platform that provide
 
 **6. Nearby/Map (1 day)**
 * Users can view the museums & exhibitions in relative geographical proximity to their location
-* Us
 
 **7. Production README (0.5 days)**
 * 
