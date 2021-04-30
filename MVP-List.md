@@ -1,6 +1,12 @@
 # MVP List
 
+gogh-&-co
+
 van Gogh & co is a clone of Google Arts & Culture, an online platform that provides a virtual renaissance of ultra high-resolution images of artworks and cultural artifacts from partner cultural organizations throughout the world at your fingertips.
+
+
+***
+
 
 1. **HOSTING ON HEROKU** (0.5 days)
 
