@@ -1,6 +1,6 @@
 # MVP List
 
-gogh-&-co
+[VAN GOGH & CO](https://github.com/angelaturi/gogh-and-co/wiki)
 
 van Gogh & co is a clone of Google Arts & Culture, an online platform that provides a virtual renaissance of ultra high-resolution images of artworks and cultural artifacts from partner cultural organizations throughout the world at your fingertips.
 
