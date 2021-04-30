@@ -1,4 +1,4 @@
-Welcome to the gogh-and-co wiki!
+Welcome to the van-gogh-and-co wiki!
 
 ## Design Docs
 
