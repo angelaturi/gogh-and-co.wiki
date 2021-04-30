@@ -16,29 +16,26 @@ van Gogh & co is a clone of Google Arts & Culture, an online platform that provi
 * Users can search for artworks, artists, places, and institutions/exhibitions by name
 * The current string and results for other users display in search suggestions
 * Clicking the search string or pressing enter takes you to a search landing page with sections matching collection, artwork/artifact profiles, and other users' galleries
-* Users can zoom in on a particular artwork to view the picture in greater detail
-* Microscopic view provides a dynamic image of an artwork and contextual information to enhance their understanding of the work
-* In microscope view interface, users can access details on the item's physical characteristics (e.g. size, material(s)), viewing notes, history of the artwork, and artist information
 
-**Artwork View (1 day)**
+**4. Artwork View (1 day)**
 * Users can zoom in on a particular artwork to view the picture in greater detail
 * Microscopic view provides a dynamic image of an artwork and contextual information to enhance their understanding of the work
 * In microscope view interface, users can access information on the item's physical characteristics (e.g. size, material(s), viewing notes, history of the artwork, and artist information
 
-**4. Favorites & Galleries (2 days)**
+**5. Favorites & Galleries (2 days)**
 * Users can favorite 'items' (artworks/artifacts) and 'topics' (artists, mediums, art movements, historical events, historical figures, places) 
 * Logged in users can compile any number of images from partner organizations to create a personalized virtual exhibition with a title, description, and any number of artwork/artifact items
 * Users can edit the title and description of galleries/collections
 * Users can delete galleries/collections
 * Users can remove artwork/artifact items from galleries
 
-**5. Virtual Gallery View (1 day)**
+**6. Virtual Gallery View (1 day)**
 * Users can virtually walk through the galleries of each partner cultural organization/tour famous sites and landmarks via Google Street View
 
-**6. Nearby/Map (1 day)**
+**7. Nearby/Map (1 day)**
 * Users can view the museums & exhibitions in geographical proximity to their location
 
-**7. Production README (0.5 days)**
+**8. Production README (0.5 days)**
 * 
 
 ## Bonus
