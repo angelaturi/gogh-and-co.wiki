@@ -13,7 +13,7 @@
 * Demo login: Users can use a demo login with full access to the site in lieu of creating a new account
 * When prompted to sign up, users will be asked to provide first name, last name, a username, and a password
 * Error messages: If an invalid input is given during the sign up or log in process, corresponding error messages will display with detailed instructions, and disappear on navigating away from the form's page.
-* Users cannot use particular features without logging in (favoriting items(images of artworks/artifacts) and topics (places, historical events, art movements, mediums, historical figures, artists), creating galleries with favorited artworks/artifacts, removing favorites, removing favorited artworks/artifacts from galleries, editing galleries, and deleting items from galleries)
+* Users cannot use particular features without logging in (favoriting 'items' (images of artworks/artifacts) and 'topics' (places, historical events, art movements, mediums, historical figures, artists), creating galleries with favorited images of artworks/artifacts, removing favorites, removing favorited images of artworks/artifacts from galleries, editing galleries, and deleting items from galleries)
 
 3. **EXPLORE & SEARCH** (2 days)
 * Users can intuitively find artworks via filters including artists, mediums, art movements, historic events, historical figures, and places
@@ -23,7 +23,7 @@
 
 4. **ARTWORK VIEW** (1 day)
 * Users can zoom in on a particular artwork to view the picture in greater detail
-* Microscopic view provides a dynamic image of an artwork and contextual information to enhance their understanding of the work
+* Microscopic view provides a dynamic image of an artwork and contextual information
 * In microscope view interface, users can access information on the item's physical characteristics (e.g. size, material(s), viewing notes, history of the artwork, and artist information
 
 5. **FAVORITES & GALLERIES** (2 days)
