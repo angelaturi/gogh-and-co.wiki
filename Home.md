@@ -1,4 +1,4 @@
-Welcome to the google-arts-culture wiki!
+Welcome to the gogh-and-co wiki!
 
 ## Design Docs
 
