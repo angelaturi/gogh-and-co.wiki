@@ -1,6 +1,6 @@
 ## MVP List
 
-Google Arts & Culture is a clone of Google Arts & Culture, an online platform of high-definition images of artworks and cultural artifacts from partner cultural organizations throughout the world.
+Masterpiece is a clone of Google Arts & Culture, an online platform that provides a virtual renaissance of high-definition images of artworks and cultural artifacts from partner cultural organizations throughout the world.
 
 **1. Hosting on Heroku (0.5 days)**
 
@@ -9,12 +9,12 @@ Google Arts & Culture is a clone of Google Arts & Culture, an online platform of
 * Users can use a demo login with full access to the site in lieu of creating a new account
 * When prompted to sign up, users will be asked to provide first name, last name, a username, and a password
 * If an invalid input is given during the sign up or log in process, corresponding error messages will display, and disappear on navigating away from the form's page.
-* Users cannot use particular features without logging in (favoriting images of artworks/artifacts, creating galleries with favorited artworks/artifacts, removing artworks/artifacts from galleries/collections, editing galleries/collections)
+* Users cannot use particular features without logging in (favoriting images of artworks and artifacts, creating galleries with favorited artworks and artifacts, removing artworks and artifacts from galleries/collections, editing galleries/collections)
 * Users can search for artworks, artists, museums, etc. and view an "explore" page and individual artwork/artifact profiles without logging in
 
 **3. Search/Explore/Artwork View (3 days)**
 * Users can intuitively find artworks via filters including artists, mediums, art movements, historic events, historical figures, and places
-* Users can search for artists and institutions/exhibitions by name, 
+* Users can search for artworks, artists, places and institutions/exhibitions by name
 * The current string and results for other users display in search suggestions
 * Clicking the search string or pressing enter takes you to a search landing page with sections matching collection, artwork profiles, and user galleries
 * Users can zoom in on a particular artwork to view the picture in greater detail
@@ -41,10 +41,9 @@ Google Arts & Culture is a clone of Google Arts & Culture, an online platform of
 ## Bonus
 
 **Collect achievements**
-
-
+* Users can collect 13 different achievement badges, linked to different features 
 
 **Events**
-
+* Users can register for exhibitions of partner organizations
 
 
