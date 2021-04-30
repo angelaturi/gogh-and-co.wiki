@@ -15,33 +15,35 @@
 * Error messages: If an invalid input is given during the sign up or log in process, corresponding error messages will display with detailed instructions, and disappear on navigating away from the form's page.
 * Users cannot use particular features without logging in (favoriting 'items' (images of artworks/artifacts) and 'topics' (places, historical events, art movements, mediums, historical figures, artists), creating galleries with favorited images of artworks/artifacts, removing favorites, removing favorited images of artworks/artifacts from galleries, editing galleries, and deleting items from galleries)
 
-3. **EXPLORE & SEARCH** (2 days)
-* Users can intuitively find artworks via filters including artists, mediums, art movements, historic events, historical figures, and places
-* Users can search for artworks, artists, places, and institutions/exhibitions by name
-* The current string and results for other users display in search suggestions
-* Clicking the search string or pressing enter takes you to a search landing page with sections matching collection, artwork/artifact profiles, and other users' galleries
-
-4. **ARTWORK VIEW** (1 day)
+3. **ARTWORK VIEW** (1 day)
 * Users can zoom in on a particular artwork to view the picture in greater detail
 * Microscopic view provides a dynamic image of an artwork and contextual information
 * In microscope view interface, users can access information on the item's physical characteristics (e.g. size, material(s), viewing notes, history of the artwork, and artist information
 
-5. **FAVORITES & GALLERIES** (2 days)
+4. **FAVORITES & GALLERIES** (2 days)
 * Users can favorite 'items' (artworks/artifacts) and 'topics' (artists, mediums, art movements, historical events, historical figures, places) 
 * Logged in users can compile any number of images from partner organizations to create a personalized virtual exhibition with a title, description, and any number of artwork/artifact items
 * Users can edit the title and description of galleries/collections
 * Users can delete galleries/collections
 * Users can remove artwork/artifact items from galleries
 
-6. **GALLERY VIEW** (1 day)
-* Users can virtually walk through the galleries of each partner cultural organization/tour famous sites and landmarks via Google Street View
-
-7. **NEARBY/MAP** (1 day)
+5. **NEARBY/MAP** (1 day)
 * Users can view the museums & exhibitions in geographical proximity to their location
+
+6. **EXPLORE** (2 days)
+* Users can intuitively find artworks via filters including artists, mediums, art movements, historic events, historical figures, and places
+
+7. **SEARCH** (1 day)
+* Users can search for artworks, artists, places, and institutions/exhibitions by name
+* The current string and results for other users display in search suggestions
+* Clicking the search string or pressing enter takes you to a search landing page with sections matching collection, artwork/artifact profiles, and other users' galleries
 
 8. **Production README** (0.5 days)
 
 ## Bonus
+
+**GALLERY VIEW**
+* Users can virtually walk through the galleries of each partner cultural organization/tour famous sites and landmarks via Google Street View
 
 **ACHIEVEMENTS**
 * Users can collect 13 different achievement badges, linked to different features of site
