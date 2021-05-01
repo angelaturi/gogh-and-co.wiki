@@ -80,4 +80,3 @@
 * index on `artwork_id`
 * `gallery_id` references `galleries`
 * `artwork_id` references `artworks`
-
