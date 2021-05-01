@@ -18,7 +18,7 @@
 3. **ARTWORK VIEW** (1 day)
 * Users can zoom in on a particular artwork to view the picture in greater detail
 * Microscopic view provides a dynamic image of an artwork and contextual information
-* In microscope view interface, users can access information on the item's physical characteristics (e.g. size, material(s), viewing notes, history of the artwork, and artist information
+* In microscope view interface, users can access information on the item's physical characteristics (e.g. size, material(s), viewing notes, history of the artwork, and artist information)
 
 4. **FAVORITES & GALLERIES** (2 days)
 * Users can favorite 'items' (artworks/artifacts) and 'topics' (artists, mediums, art movements, historical events, historical figures, places) 
