@@ -23,18 +23,18 @@
 4. **FAVORITES & GALLERIES** (2 days)
 * Users can favorite 'items' (artworks) and 'topics' (artists, mediums, art movements) 
 * Logged in users can compile any number of images from partner organizations to create a personalized virtual exhibition with a title, description, and any number of artwork/artifact items
-* Users can edit the title and description of galleries/collections
-* Users can delete galleries/collections
-* Users can remove artwork/artifact items from galleries
+* Users can edit the title and description of galleries
+* Users can delete galleries
+* Users can remove items from galleries
 
 5. **NEARBY/MAP** (1 day)
-* Users can view the museums & exhibitions in geographical proximity to their location
+* Users can view the museums & exhibitions in nearby proximity to their location
 
 6. **EXPLORE** (2 days)
-* Users can intuitively find artworks via filters including artists, mediums, art movements, historic events, historical figures, and places
+* Users can intuitively find artworks via filters including color, time, artists, mediums, and art movements
 
 7. **SEARCH** (1 day)
-* Users can search for artworks, artists, places, and institutions/exhibitions by name
+* Users can search for artworks, artists, and institutions/exhibitions by name
 * The current string and results for other users display in search suggestions
 * Clicking the search string or pressing enter takes you to a search landing page with sections matching collection, artwork/artifact profiles, and other users' galleries
 
@@ -44,6 +44,9 @@
 
 **GALLERY VIEW**
 * Users can virtually walk through the galleries of each partner cultural organization/tour famous sites and landmarks via Google Street View
+
+**ADDITIONAL FILTERS**
+* Users can filter artworks by places, historical events, and historical figures
 
 **ACHIEVEMENTS**
 * Users can collect 13 different achievement badges, linked to different features of site
