@@ -46,16 +46,16 @@
 ## Bonus
 
 **Gallery View**
-> * Users can virtually walk through the galleries of each partner cultural organization/tour famous sites and landmarks via Google Street View
-> > [PREVIEW](https://artsandculture.google.com/streetview/bgEuwDxel93-Pg?sv_lng=-73.9773867&sv_lat=40.7615839&sv_h=98&sv_p=-6&sv_pid=4HqvEMBsZqQYkgBf0VvgPw&sv_z=1.0000000000000002)
+* Users can virtually walk through the galleries of each partner cultural organization/tour famous sites and landmarks via Google Street View
+> [PREVIEW](https://artsandculture.google.com/streetview/bgEuwDxel93-Pg?sv_lng=-73.9773867&sv_lat=40.7615839&sv_h=98&sv_p=-6&sv_pid=4HqvEMBsZqQYkgBf0VvgPw&sv_z=1.0000000000000002)
 
 **Additional Filters**
-> * Users can filter artworks by places, historical events, and historical figures
+* Users can filter artworks by places, historical events, and historical figures
 
 **Achievements**
-> * Users can collect 13 different achievement badges, linked to different features of site
+* Users can collect 13 different achievement badges, linked to different features of site
 
 **Events**
-> * Users can register for events of partner organizations
+* Users can register for events of partner organizations
 
 
