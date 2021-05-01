@@ -12,6 +12,10 @@
 * index on `name`
 * index on `session_token, unique: true`
 
+
+***
+
+
 `artworks`
 |**column name**|**data type**|**details**|
 |---|---|---|
@@ -28,6 +32,10 @@
 |updated_at|datetime|not null|
 * index on `title`
 
+
+***
+
+
 `favorites` - joins table between users and artworks
 |**column name**|**data type**|**details**|
 |---|---|---|
@@ -41,6 +49,10 @@
 * `favoriter_id` references `users`
 * `artwork_id` references `artworks`
 
+
+***
+
+
 `collected_artworks`
 |**column name**|**data type**|**details**|
 |---|---|---|
@@ -53,6 +65,10 @@
 * index on `artwork_id`
 * `collector_id` references `users`
 * `artwork_id` references `artworks`
+
+
+***
+
 
 `galleries`
 |**column name**|**data type**|**details**|
