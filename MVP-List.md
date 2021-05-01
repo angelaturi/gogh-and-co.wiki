@@ -3,8 +3,6 @@
 [van Gogh & co](https://github.com/angelaturi/gogh-and-co/wiki) is a clone of Google Arts & Culture, an online platform that provides a virtual renaissance of ultra high-resolution images of artworks and cultural artifacts from partner cultural organizations throughout the world at your fingertips.
 
 
-***
-
 
 ### 1. **Hosting on Heroku** (0.5 days)
 
