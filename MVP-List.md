@@ -15,23 +15,28 @@
 * Error messages: If an invalid input is given during the sign up or log in process, corresponding error messages will display with detailed instructions, and disappear on navigating away from the form's page.
 * Users cannot use particular features without logging in (favoriting 'items' (images of artworks) and 'topics' (art movements, mediums, artists), creating galleries with favorited images of artworks, removing favorites, removing favorited images of artworks from galleries, editing galleries, and deleting items from galleries)
 
-3. **ARTWORK VIEW** (1 day)
-* Users can zoom in on a particular artwork to view the picture in greater detail
+3. **MICROSCOPIC VIEW** (1 day)
+* With microscopic view, users can zoom in on a particular artwork to view the picture in greater detail
 * Microscopic view provides a dynamic image of an artwork and contextual information
-* In microscope view interface, users can access information on the item's physical characteristics (e.g. size, material(s), viewing notes, history of the artwork, and artist information)
+* In microscope view interface, users can access information on the item's physical characteristics including size, materials, viewing notes, history of the artwork, and artist information.
+[PREVIEW](https://artsandculture.google.com/asset/the-starry-night-vincent-van-gogh/bgEuwDxel93-Pg)
 
 4. **FAVORITES & GALLERIES** (2 days)
 * Users can favorite 'items' (artworks) and 'topics' (artists, mediums, art movements) 
-* Logged in users can compile any number of images from partner organizations to create a personalized virtual exhibition with a title, description, and any number of artwork/artifact items
-* Users can edit the title and description of galleries
+* Logged in users can compile any number of images from partner organizations to curate a personalized virtual exhibition with a title, description, and any number of artworks
+* Users can remove favorites
+* Users can edit the titles and descriptions of galleries
 * Users can delete galleries
 * Users can remove items from galleries
+[PREVIEW](https://artsandculture.google.com/profile)
 
 5. **NEARBY/MAP** (1 day)
 * Users can view the museums & exhibitions in nearby proximity to their location
+[PREVIEW](https://artsandculture.google.com/nearby)
 
 6. **EXPLORE** (2 days)
-* Users can intuitively find artworks via filters including color, time, artists, mediums, and art movements
+* Users can find artworks via filters including color, time, artists, mediums, and art movements
+[PREVIEW](https://artsandculture.google.com/explore)
 
 7. **SEARCH** (1 day)
 * Users can search for artworks, artists, and institutions/exhibitions by name
@@ -44,6 +49,7 @@
 
 **GALLERY VIEW**
 * Users can virtually walk through the galleries of each partner cultural organization/tour famous sites and landmarks via Google Street View
+[PREVIEW](https://artsandculture.google.com/streetview/bgEuwDxel93-Pg?sv_lng=-73.9773867&sv_lat=40.7615839&sv_h=98&sv_p=-6&sv_pid=4HqvEMBsZqQYkgBf0VvgPw&sv_z=1.0000000000000002)
 
 **ADDITIONAL FILTERS**
 * Users can filter artworks by places, historical events, and historical figures
