@@ -53,23 +53,6 @@
 ***
 
 
-`collected_artworks`
-|**column name**|**data type**|**details**|
-|---|---|---|
-|id|integer|not null, primary key|
-|collector_id|integer|not null, indexed, foreign key|
-|artwork_id|integer|not null, indexed, foreign key|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-* index on `collector_id`
-* index on `artwork_id`
-* `collector_id` references `users`
-* `artwork_id` references `artworks`
-
-
-***
-
-
 `galleries`
 |**column name**|**data type**|**details**|
 |---|---|---|
@@ -82,4 +65,20 @@
 * index on `user_id`
 * `user_id` references `users`
 
+
+***
+
+
+`collected_artworks` - joins table between artworks and galleries
+|**column name**|**data type**|**details**|
+|---|---|---|
+|id|integer|not null, primary key|
+|gallery_id|integer|not null, indexed, foreign key|
+|artwork_id|integer|not null, indexed, foreign key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+* index on `gallery_id`
+* index on `artwork_id`
+* `gallery_id` references `galleries`
+* `artwork_id` references `artworks`
 
