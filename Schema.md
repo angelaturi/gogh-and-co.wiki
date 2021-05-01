@@ -8,12 +8,16 @@
 |session_token|string|not null, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* index on `email, unique: true`
+* index on `name`
+* index on `session_token, unique: true`
 
 `artworks`
 |**column name**|**data type**|**details**|
 |---|---|---|
 |id|integer|not null, primary key|
-|title|string|not null|
+|title|string|not null, indexed|
+|image_url|string|not null|
 |creator|string|not null|
 |date_created|integer|not null|
 |style|string|not null|
@@ -22,6 +26,7 @@
 |museum|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* index on `title`
 
 `favorites` - joins table between users and artworks
 |**column name**|**data type**|**details**|
@@ -31,6 +36,10 @@
 |artwork_id|integer|not null, indexed, foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* index on `favoriter_id`
+* index on `artwork_id`
+* `favoriter_id` references `users`
+* `artwork_id` references `artworks`
 
 `collected_artworks`
 |**column name**|**data type**|**details**|
@@ -40,7 +49,10 @@
 |artwork_id|integer|not null, indexed, foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-
+* index on `collector_id`
+* index on `artwork_id`
+* `collector_id` references `users`
+* `artwork_id` references `artworks`
 
 `galleries`
 |**column name**|**data type**|**details**|
@@ -51,6 +63,7 @@
 |user_id|integer|not null, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-
+* index on `user_id`
+* `user_id` references `users`
 
 
