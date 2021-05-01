@@ -1,4 +1,4 @@
-`users`
+## `users`
 |**column name**|**data type**|**details**|
 |---|---|---|
 |id|integer|not null, primary key|
@@ -16,12 +16,11 @@
 ***
 
 
-`artworks`
+## `artworks`
 |**column name**|**data type**|**details**|
 |---|---|---|
 |id|integer|not null, primary key|
 |title|string|not null, indexed|
-|image_url|string|not null|
 |creator|string|not null|
 |date_created|integer|not null|
 |style|string|not null|
@@ -36,7 +35,7 @@
 ***
 
 
-`favorites` - joins table between users and artworks
+## `favorites` - joins table between users and artworks
 |**column name**|**data type**|**details**|
 |---|---|---|
 |id|integer|not null, primary key|
@@ -53,7 +52,7 @@
 ***
 
 
-`galleries`
+## `galleries`
 |**column name**|**data type**|**details**|
 |---|---|---|
 |id|integer|not null, primary key|
@@ -69,7 +68,7 @@
 ***
 
 
-`collected_artworks` - joins table between artworks and galleries
+## `collected_artworks` - joins table between artworks and galleries
 |**column name**|**data type**|**details**|
 |---|---|---|
 |id|integer|not null, primary key|
