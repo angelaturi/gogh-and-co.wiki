@@ -23,6 +23,7 @@
 |title|string|not null, indexed|
 |creator|string|not null|
 |date_created|integer|not null|
+|color|string|not null|
 |style|string|not null|
 |type|string|not null|
 |medium|string|not null|
