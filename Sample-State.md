@@ -20,33 +20,33 @@
      artworks: {
             12: {
                 id: 12,
-                title: "The Persistence of Memory"
-                creator: "Salvador Dalí"
-                date_created: 1931
-                color: "brown"
-                style: "Surrealism"
-                medium: "oil on canvas"
-                museum: "Museum of Modern Art"
+                title: "The Persistence of Memory",
+                creator: "Salvador Dalí",
+                date_created: 1931,
+                color: "brown",
+                style: "Surrealism",
+                medium: "oil on canvas",
+                museum: "Museum of Modern Art",
              },
             24: {
                 id: 24,
-                title: "The Starry Night"
-                creator: "Vincent van Gogh"
-                date_created: 1889
-                color: "blue"
-                style: "Impressionism"
-                medium: "oil on canvas"
-                museum: "Museum of Modern Art"
+                title: "The Starry Night",
+                creator: "Vincent van Gogh",
+                date_created: 1889,
+                color: "blue",
+                style: "Impressionism",
+                medium: "oil on canvas",
+                museum: "Museum of Modern Art",
              },
             33: {
                 id: 33,
-                title: "Agapanthus"
-                creator: "Claude Monet"
-                date_created: 1914-26
-                color: "purple"
-                style: "Impressionism"
-                medium: "oil on canvas"
-                museum: "Museum of Modern Art"
+                title: "Agapanthus",
+                creator: "Claude Monet",
+                date_created: 1914-26,
+                color: "purple",
+                style: "Impressionism",
+                medium: "oil on canvas",
+                museum: "Museum of Modern Art",
              },
    favorites: {
              4: {
@@ -67,18 +67,18 @@
    galleries: {
              2: {
                 id: 2,
-                title: "nature"
-                description: "flowers, trees galore"
+                title: "nature",
+                description: "flowers, trees galore",
              },
             13: {
                 id: 13,
-                title: "bits and bobs"
-                description: "cool things to look at"
+                title: "bits and bobs",
+                description: "cool things to look at",
              },
            17: {
                 id: 17,
-                title: "places"
-                description: "my favorite places in the world"
+                title: "places",
+                description: "my favorite places in the world",
              },
 collected_artworks: {
            10: {
