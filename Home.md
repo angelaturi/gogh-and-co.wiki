@@ -5,3 +5,5 @@ Welcome to the van-gogh-and-co wiki!
 [MVP List](https://github.com/angelaturi/google-arts-culture/wiki/MVP-List)
 
 [Schema](https://github.com/angelaturi/gogh-and-co/wiki/Schema)
+
+[Sample State](https://github.com/angelaturi/gogh-and-co/wiki/Sample-State)
