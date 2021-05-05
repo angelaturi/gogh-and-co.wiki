@@ -7,3 +7,6 @@ Welcome to the van-gogh-and-co wiki!
 [Schema](https://github.com/angelaturi/gogh-and-co/wiki/Schema)
 
 [Sample State](https://github.com/angelaturi/gogh-and-co/wiki/Sample-State)
+
+[Backend Routes](https://github.com/angelaturi/gogh-and-co/wiki/Backend-Routes)
+
