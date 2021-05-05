@@ -4,17 +4,17 @@
         users: {
              5: {
                 id: 5,
-                username: "picasso-luver5"
+                username: "Surreal-Killer"
                 name: "Emma Baxter"
              },
              6: {
                 id: 6,
-                username: "waterlily6"
+                username: "One-for-the-Monet"
                 name: "Angela Turi"
              },
              7: {
                 id: 7,
-                username: "vangoghgirl7"
+                username: "A-Mee-Gogh"
                 name: "Lauren Turi"
              },
      artworks: {
