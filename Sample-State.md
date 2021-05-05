@@ -4,18 +4,18 @@
         users: {
              5: {
                 id: 5,
-                username: "Surreal-Killer"
-                name: "Emma Baxter"
+                username: "Surreal-Killer",
+                name: "Emma Baxter",
              },
              6: {
                 id: 6,
-                username: "One-for-the-Monet"
-                name: "Angela Turi"
+                username: "One-for-the-Monet",
+                name: "Angela Turi",
              },
              7: {
                 id: 7,
-                username: "A-Mee-Gogh"
-                name: "Lauren Turi"
+                username: "A-Mee-Gogh",
+                name: "Lauren Turi",
              },
      artworks: {
             12: {
