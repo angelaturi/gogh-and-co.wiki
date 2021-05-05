@@ -10,3 +10,4 @@ Welcome to the van-gogh-and-co wiki!
 
 [Backend Routes](https://github.com/angelaturi/gogh-and-co/wiki/Backend-Routes)
 
+[Frontend Routes](https://github.com/angelaturi/gogh-and-co/wiki/Frontend-Routes)
