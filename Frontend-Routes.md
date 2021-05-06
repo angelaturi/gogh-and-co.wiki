@@ -16,6 +16,10 @@
 * `/profile`
     * `/favorites` 
     * `/galleries`
+* `/favorites`
+   * `FavoriteIndex`
+* `/favorites/favoriteId`
+   * `FavoriteDetails`
 * `/galleries`
    * `GalleryIndex`
 * `/galleries/galleryId`
