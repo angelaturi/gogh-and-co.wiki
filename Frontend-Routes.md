@@ -13,22 +13,20 @@
        * `ArtworkIndexItem`
 * `/artworks/artworkId`
    * `ArtworkDetails`
+* `/nearby`
 * `/profile`
-    * `/favorites` 
+    * `/favorites`
+       * `FavoriteIndex`
+     * `/favorites/favoriteId`
+       * `FavoriteDetails`
     * `/galleries`
-* `/favorites`
-   * `FavoriteIndex`
-* `/favorites/favoriteId`
-   * `FavoriteDetails`
-* `/galleries`
-   * `GalleryIndex`
-* `/galleries/galleryId`
-   * `GalleryDetails`
-* `/galleries/new`
-   * `GalleryForm`
-* `/galleries/edit`
-   * `GalleryForm`
-
+       * `GalleryIndex`
+    * `/galleries/galleryId`
+       * `GalleryDetails`
+    * `/galleries/new`
+       * `GalleryForm`
+    * `/galleries/edit`
+       * `GalleryForm`
 * `/search`
     * `SearchBar`
 
