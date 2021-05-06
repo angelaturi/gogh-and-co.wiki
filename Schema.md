@@ -2,8 +2,9 @@
 |**column name**|**data type**|**details**|
 |---|---|---|
 |id|integer|not null, primary key|
-|username|string|not null, indexed, unique|
-|name|string|not null, indexed|
+|email|string|not null, indexed, unique|
+|first_name|string|not null, indexed|
+|last_name|string|not null, indexed|
 |password_digest|string|not null|
 |session_token|string|not null, indexed, unique|
 |created_at|datetime|not null|
@@ -21,17 +22,32 @@
 |---|---|---|
 |id|integer|not null, primary key|
 |title|string|not null, indexed|
-|creator|string|not null|
+|creator_id|integer|not null, indexed, foreign key|
 |date_created|integer|not null|
 |color|string|not null|
 |style|string|not null|
-|type|string|not null|
 |medium|string|not null|
 |museum|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * index on `title`
+* index on `creator_id`
+* `creator_id` references `artists`
+* color options: white, gray, pink, purple, dark blue, light blue, green, yellow, red, brown, black 
+* style options: cubism, expressionism, fauvism, folk art, impressionism, modernism, pop art, post-impressionism, surrealism
+* medium options: oil on canvas, gold on canvas, platinum on canvas, acrylic with metallic enamel paint on canvas,
 
+***
+
+
+## `artist` - joins table between artworks and galleries
+|**column name**|**data type**|**details**|
+|---|---|---|
+|id|integer|not null, primary key|
+|name|string|not null, indexed|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+* index on `name`
 
 ***
 
