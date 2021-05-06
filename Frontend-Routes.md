@@ -16,6 +16,15 @@
 * `/profile`
     * `/favorites` 
     * `/galleries`
+* `/galleries`
+   * `GalleryIndex`
+* `/galleries/galleryId`
+   * `GalleryDetails`
+* `/galleries/new`
+   * `GalleryForm`
+* `/galleries/edit`
+   * `GalleryForm`
+
 * `/search`
     * `SearchBar`
 
