@@ -3,9 +3,7 @@
     * App
         * `NavSidebar`
             * `NavLinks`
-            * `CurrentUserBlub`
         * [ Main Component ]
-        * `Right Bar`
 
 ***
 
