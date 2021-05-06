@@ -40,11 +40,13 @@
 ***
 
 
-## `artist` - joins table between artworks and galleries
+## `artists` - joins table between artworks and galleries
 |**column name**|**data type**|**details**|
 |---|---|---|
 |id|integer|not null, primary key|
 |name|string|not null, indexed|
+|born|integer|not null|
+|died|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * index on `name`
