@@ -14,16 +14,16 @@
 * `GET /api/artworks/:id` - shows a particular artwork
 * `GET /api/artworks` - shows all artworks
 * `GET /api/songs/search` - custom route, used with query string - searches contents of song for search string and returns matching artworks
-* `GET /api/artworks/favorites` - custom route, shows favorites
-* `POST /api/artworks/favorite` - custom route, create favorite
-* `GET /api/artworks/galleries` - custom route, shows galleries
+* `GET /api/artworks/favorites` - custom route, favorites of current user
+* `POST /api/artworks/favorite` - custom route, create new favorite
+* `GET /api/artworks/galleries` - custom route, artworks in gallery
 
 ### `galleries`
 * `GET /api/galleries/:id` - shows a particular gallery
 * `POST /api/galleries` - creates a new gallery
 * `DELETE /api/galleries` - deletes gallery
-* `GET /api/galleries/favorites` - custom route, shows favorites
+* `PATCH /api/galleries/:id` - edit gallery
+* `GET /api/galleries/favorites` - custom route, shows favorites of current user
 
 ### `collected_artworks`
-* `POST /api/collected_artworks/collect`
-* `POST /api/collected_artworks/recollect`
+* `POST /api/collected_artworks/collect` - collect a new artwork from favorites
