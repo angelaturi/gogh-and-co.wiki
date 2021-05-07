@@ -10,28 +10,27 @@
 ## Either:
 * `/explore`
     * `ArtworkIndex`
-       * `ArtworkIndexItem`
+        * `ArtworkIndexItem`
 * `/artworks/artworkId`
    * `ArtworkDetails`
 * `/nearby`
-* `/profile`
-    * `/favorites`
-       * `FavoriteIndex`
-     * `/favorites/favoriteId`
-       * `FavoriteDetails`
-    * `/galleries`
-       * `GalleryIndex`
-    * `/galleries/galleryId`
-       * `GalleryDetails`
-    * `/galleries/new`
-       * `GalleryForm`
-    * `/galleries/edit`
-       * `GalleryForm`
-* `/search`
+
+* `/favorites`
+    * `FavoritesIndex`
+    * `/favorites/galleries/:id`
+        * `FavoriteGallery`
+* `/galleries/galleryId`
+    * `GalleryDetails`
+* `/galleries/new`
+    * `GalleryForm`
+* `/galleries/edit`
+    * `GalleryForm`
+* `/search/:word`
     * `SearchBar`
+* `/search/:word/artworkId`
+    * `ArtworkIndexItem`
 
 ## If logged in:
-* `/`
+* `/`(exact)
+    * Redirects to `/home`
 * `/home`
-* favorites
-* galleries
