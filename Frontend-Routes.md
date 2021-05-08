@@ -7,7 +7,6 @@
 
 ***
 
-## Either:
 * `/explore`
     * `ArtworkIndex`
         * `ArtworkIndexItem`
@@ -25,10 +24,8 @@
     * `GalleryForm`
 * `/galleries/edit`
     * `GalleryForm`
-* `/search/:word`
+* `/search`
     * `SearchBar`
-* `/search/:word/artworkId`
-    * `ArtworkIndexItem`
 
 ## If logged in:
 * `/`(exact)
