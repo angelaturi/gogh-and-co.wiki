@@ -40,7 +40,7 @@
 ***
 
 
-## `artists` - joins table between artworks and galleries
+## `artists`
 |**column name**|**data type**|**details**|
 |---|---|---|
 |id|integer|not null, primary key|
