@@ -46,8 +46,8 @@
 |---|---|---|
 |id|integer|not null, primary key|
 |name|string|not null, indexed|
-|born|integer|not null|
-|died|integer|not null|
+|born|date|not null|
+|died|date|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * index on `name`
