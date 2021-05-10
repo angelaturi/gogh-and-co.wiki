@@ -7,6 +7,7 @@
 |last_name|string|not null, indexed|
 |password_digest|string|not null|
 |session_token|string|not null, indexed, unique|
+|profile_image_url|string||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * index on `email, unique: true`
