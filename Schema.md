@@ -29,6 +29,8 @@
 |style|string|not null|
 |medium|string|not null|
 |partner_organization|string|not null|
+|url|string|not null|
+|thumb_url|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * index on `title`
