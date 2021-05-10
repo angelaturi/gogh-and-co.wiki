@@ -76,11 +76,12 @@
 |**column name**|**data type**|**details**|
 |---|---|---|
 |id|integer|not null, primary key|
-|title|string|not null|
+|title|string|not null, indexed|
 |description|text||
 |user_id|integer|not null, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* index on `title`
 * index on `user_id`
 * `user_id` references `users`
 
