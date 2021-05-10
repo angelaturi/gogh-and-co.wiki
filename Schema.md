@@ -24,11 +24,11 @@
 |id|integer|not null, primary key|
 |title|string|not null, indexed|
 |creator_id|integer|not null, indexed, foreign key|
-|date_created|integer|not null|
+|date_created|date|not null|
 |color|string|not null|
 |style|string|not null|
 |medium|string|not null|
-|museum|string|not null|
+|partner_organization|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * index on `title`
