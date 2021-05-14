@@ -28,10 +28,6 @@
 > * Users can remove items from galleries
 > > [PREVIEW](https://artsandculture.google.com/profile)
 
-### 5. **Nearby/Map** (1 day)
-> * Users can view the museums & exhibitions in nearby proximity to their location
-> > [PREVIEW](https://artsandculture.google.com/nearby)
-
 ### 6. **Explore** (2 days)
 > * Users can find artworks via filters including color, time, artists, mediums, and art movements
 > > [PREVIEW](https://artsandculture.google.com/explore)
@@ -48,6 +44,10 @@
 **Gallery View**
 * Users can virtually walk through the galleries of each partner cultural organization/tour famous sites and landmarks via Google Street View
 > [PREVIEW](https://artsandculture.google.com/streetview/bgEuwDxel93-Pg?sv_lng=-73.9773867&sv_lat=40.7615839&sv_h=98&sv_p=-6&sv_pid=4HqvEMBsZqQYkgBf0VvgPw&sv_z=1.0000000000000002)
+
+**Nearby/Map** 
+> * Users can view the museums & exhibitions in nearby proximity to their location
+> > [PREVIEW](https://artsandculture.google.com/nearby)
 
 **Additional Filters**
 * Users can filter artworks by places, historical events, and historical figures
